@@ -1,6 +1,6 @@
 The change (reduction) of $CO_2e$ emissions due to an energetic building refurbishment can be estimated as follows:
 
-### $\Delta E = A_H \cdot ( \alpha_{old} \cdot \beta_{old} - \alpha_{new} \cdot \beta_{new})$
+$\Delta E = A_H \cdot ( \alpha_{old} \cdot \beta_{old} - \alpha_{new} \cdot \beta_{new})$
 
 $\Delta E$: Change of $CO_2e$-emissions due to refurbishment in $t/a$<br/>
 $A_H$: Heated building area in $m^2$<br/>
